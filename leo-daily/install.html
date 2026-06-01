@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#f58f6c" />
+    <title>安装今日小狮子</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+    <link rel="stylesheet" href="./styles.css?v=8" />
+  </head>
+  <body class="install-page">
+    <main class="install-shell">
+      <section class="install-hero" aria-labelledby="installTitle">
+        <picture>
+          <source srcset="./assets/daily-visual.webp" type="image/webp" />
+          <img class="install-art" src="./assets/daily-visual.png" alt="" />
+        </picture>
+        <div class="install-shade"></div>
+        <div class="install-content">
+          <p class="eyebrow">给她的小应用</p>
+          <h1 id="installTitle">今日小狮子</h1>
+          <p id="installIntro">打开后添加到主屏幕，以后像 App 一样点图标就能用。</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="./index.html">
+              <i data-lucide="heart"></i>
+              <span>先打开看看</span>
+            </a>
+            <button class="button button-soft" id="copyLinkButton" type="button">
+              <i data-lucide="copy"></i>
+              <span>复制链接</span>
+            </button>
+            <button class="button button-soft" id="promptInstallButton" type="button" hidden>
+              <i data-lucide="download"></i>
+              <span>直接安装</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="install-card" id="browserNotice" hidden>
+        <p class="section-kicker">先换浏览器</p>
+        <h2>请点右上角，用系统浏览器打开</h2>
+        <p>微信、QQ、微博这类内置浏览器通常不能安装到主屏幕。打开到 Safari 或 Chrome 后再继续。</p>
+      </section>
+
+      <section class="install-card" id="androidSteps" hidden>
+        <p class="section-kicker">Android</p>
+        <h2>Chrome 里点安装</h2>
+        <ol class="install-steps">
+          <li>用 Chrome 打开这个页面。</li>
+          <li>点页面里的“先打开看看”。</li>
+          <li>如果弹出安装提示，点“安装”；没有弹出就点右上角菜单，再点“添加到主屏幕”或“安装应用”。</li>
+        </ol>
+      </section>
+
+      <section class="install-card" id="iosSteps" hidden>
+        <p class="section-kicker">iPhone</p>
+        <h2>Safari 里添加到主屏幕</h2>
+        <ol class="install-steps">
+          <li>用 Safari 打开这个页面。</li>
+          <li>点底部分享按钮。</li>
+          <li>选择“添加到主屏幕”，名称保留“今日小狮子”，再点添加。</li>
+        </ol>
+      </section>
+
+      <section class="install-card" id="desktopSteps" hidden>
+        <p class="section-kicker">电脑预览</p>
+        <h2>手机上安装更合适</h2>
+        <p>这个页面已经可以在电脑打开；正式给她用时，把部署后的 HTTPS 链接发到手机上安装。</p>
+      </section>
+
+      <section class="install-card">
+        <p class="section-kicker">最省心发法</p>
+        <h2>你只需要发一句话</h2>
+        <p class="share-copy" id="shareCopy">我给你做了一个小应用，点开后按页面提示添加到主屏幕就好。</p>
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+    <script src="./install.js?v=1" defer></script>
+  </body>
+</html>
